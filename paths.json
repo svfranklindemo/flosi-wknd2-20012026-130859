@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/language-masters/fr/:/fr/",
-    "/content/wknd-universal/language-masters/fr:/fr",
-    "/content/wknd-universal/language-masters/es/:/es/",
-    "/content/wknd-universal/language-masters/es:/es",
-    "/content/wknd-universal/language-masters/ja/:/ja/",
-    "/content/wknd-universal/language-masters/ja:/ja",
-    "/content/wknd-universal/language-masters/de/:/de/",
-    "/content/wknd-universal/language-masters/de:/de",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json"
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/en:/",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/en/:/en/",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/fr/:/fr/",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/fr:/fr",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/es/:/es/",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/es:/es",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/ja/:/ja/",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/ja:/ja",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/de/:/de/",
+    "/content/flosi-flosi-2026-1-20-10-8-56/language-masters/de:/de",
+    "/content/flosi-flosi-2026-1-20-10-8-56/configuration:/.helix/config.json",
+    "/content/flosi-flosi-2026-1-20-10-8-56/metadata:/metadata.json",
+    "/content/flosi-flosi-2026-1-20-10-8-56/redirects:/redirects.json",
+    "/content/flosi-flosi-2026-1-20-10-8-56/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/flosi-flosi-2026-1-20-10-8-56/",
+    "/content/dam/flosi-flosi-2026-1-20-10-8-56/"
   ]
 }
